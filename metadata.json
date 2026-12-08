@@ -1,0 +1,6 @@
+{
+  "name": "FoodBridge",
+  "description": "FoodBridge – Connecting Extra Food with People in Need. A modern, responsive, multilingual food donation platform linking donors, NGOs, and volunteers.",
+  "requestFramePermissions": ["geolocation"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
